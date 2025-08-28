@@ -1,0 +1,206 @@
+{
+  "project_info": {
+    "project_number": "697138347184",
+    "project_id": "samplefire-9dac8",
+    "storage_bucket": "samplefire-9dac8.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697138347184:android:e42e998bdbac3b12aecf75",
+        "android_client_info": {
+          "package_name": "com.example.crud_sample"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697138347184-ft42vqk1gsgahuijmbiol9hvu8s99kf4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.crud_sample",
+            "certificate_hash": "1bdd0bdb7ca35d04c471b1042142b1d4b9b35f84"
+          }
+        },
+        {
+          "client_id": "697138347184-122uotk4pdhk4247skgb5p4ateq8je98.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD90Vcg5r-tQyfwF1v2EIfvLcmv-fI_D9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697138347184-122uotk4pdhk4247skgb5p4ateq8je98.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "697138347184-4irqbgqclf84pteqmuq7kmvn510vv3p2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.crudSample"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697138347184:android:f5bc47c893cefd49aecf75",
+        "android_client_info": {
+          "package_name": "com.example.nike_e_com"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697138347184-hojrfeh12pau6s1vbmsa0v1k5hbkdmuk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nike_e_com",
+            "certificate_hash": "1bdd0bdb7ca35d04c471b1042142b1d4b9b35f84"
+          }
+        },
+        {
+          "client_id": "697138347184-122uotk4pdhk4247skgb5p4ateq8je98.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD90Vcg5r-tQyfwF1v2EIfvLcmv-fI_D9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697138347184-122uotk4pdhk4247skgb5p4ateq8je98.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "697138347184-4irqbgqclf84pteqmuq7kmvn510vv3p2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.crudSample"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697138347184:android:ce6853fedbca4aecaecf75",
+        "android_client_info": {
+          "package_name": "com.example.sm_clone_ziya"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697138347184-122uotk4pdhk4247skgb5p4ateq8je98.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD90Vcg5r-tQyfwF1v2EIfvLcmv-fI_D9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697138347184-122uotk4pdhk4247skgb5p4ateq8je98.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "697138347184-4irqbgqclf84pteqmuq7kmvn510vv3p2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.crudSample"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697138347184:android:892bc354132d2713aecf75",
+        "android_client_info": {
+          "package_name": "com.example.sm_feed_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697138347184-122uotk4pdhk4247skgb5p4ateq8je98.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD90Vcg5r-tQyfwF1v2EIfvLcmv-fI_D9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697138347184-122uotk4pdhk4247skgb5p4ateq8je98.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "697138347184-4irqbgqclf84pteqmuq7kmvn510vv3p2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.crudSample"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697138347184:android:6fc3e1ec77338c2daecf75",
+        "android_client_info": {
+          "package_name": "com.sample_firebase.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "697138347184-122uotk4pdhk4247skgb5p4ateq8je98.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD90Vcg5r-tQyfwF1v2EIfvLcmv-fI_D9o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "697138347184-122uotk4pdhk4247skgb5p4ateq8je98.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "697138347184-4irqbgqclf84pteqmuq7kmvn510vv3p2.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.crudSample"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
